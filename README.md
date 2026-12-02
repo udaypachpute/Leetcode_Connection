@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1882-process-tasks-using-servers) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0268-missing-number) |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2747-count-zero-request-servers](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2747-count-zero-request-servers) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2747-count-zero-request-servers](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/udaypachpute/Leetcode_Connection/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -136,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -197,4 +202,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1357-apply-discount-every-n-orders) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
