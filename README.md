@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1882-process-tasks-using-servers) |
 | [1992-find-all-groups-of-farmland](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/udaypachpute/Leetcode_Connection/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/udaypachpute/Leetcode_Connection/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -225,4 +227,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/udaypachpute/Leetcode_Connection/tree/master/1202-smallest-string-with-swaps) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/udaypachpute/Leetcode_Connection/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
